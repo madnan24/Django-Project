@@ -14,11 +14,13 @@
 
       <!-- Entry header -->
       <h4 class="card-header">
-        {{ entry.date_added|date:'M d, Y H:i' }}
-        <small>
-          <a href="{% url 'learning_logs:edit_entry' entry.id %}">edit entry</a>
-        </small>
-      </h4>
+  {{ entry.date_added|date:'M d, Y H:i' }} —
+  {{ entry.hours_spent }} hours
+  <small class="float-end">
+    <a href="{% url 'learning_logs:edit_entry' entry.id %}">edit entry</a>
+  </small>
+</h4>
+
 
       <!-- Entry body -->
       <div class="card-body">
